@@ -63,6 +63,8 @@ Una restricción nueva puede fallar si ya existen datos incorrectos. Antes de ca
 6. ¿Qué inscripciones apuntan a estudiantes o cursos inexistentes?
 7. ¿Qué parejas estudiante-curso aparecen más de una vez?
 
+Consulta [`consultas-auditoria.md`](consultas-auditoria.md) para obtener las siete consultas completas y pegarlas en el lugar correcto. Puedes copiarlas, pero debes ejecutar cada una y explicar con tus palabras qué detecta.
+
 Pistas útiles:
 
 ```sql

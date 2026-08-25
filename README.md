@@ -50,8 +50,9 @@ Ruta rápida:
 
 1. Abre `clase-2-integridad-datos/guia-estudiante.md`.
 2. Ejecuta el punto de partida: `node --experimental-sqlite clase-2-integridad-datos/ejercicio-starter.js`.
-3. Completa los `TODO` del starter y repite las pruebas hasta que el resumen indique `16/16 en OK`.
-4. Resuelve el reto final con `JOIN` y `GROUP BY` sin buscar una solución completa en este repositorio.
+3. Abre `clase-2-integridad-datos/consultas-auditoria.md`, pega las siete consultas donde se indica y explica qué detecta cada una.
+4. Completa los `TODO` de integridad del starter y repite las pruebas hasta que el resumen indique `16/16 en OK`.
+5. Resuelve el reto final con `JOIN` y `GROUP BY` sin buscar una solución completa en este repositorio.
 
 ## Qué archivos mirar primero
 
